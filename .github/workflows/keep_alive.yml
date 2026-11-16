@@ -1,0 +1,12 @@
+name: Keep Streamlit Alive
+on:
+  schedule:
+    - cron: '0 */12 * * *' # Автоматический запуск каждые 12 часов
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping Streamlit App
+        run: curl -sL https://ecopyrolysis-9vhwgv837ccqkx8za89zwh.streamlit.app/ > /dev/null
