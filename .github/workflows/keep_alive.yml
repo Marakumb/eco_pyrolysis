@@ -9,4 +9,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Ping Streamlit App
-        run: curl -sL https://ecopyrolysis-9vhwgv837ccqkx8za89zwh.streamlit.app/ > /dev/null
+        run: curl -s https://ecopyrolysis-9vhwgv837ccqkx8za89zwh.streamlit.app > /dev/null || true
